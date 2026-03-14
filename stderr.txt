@@ -1,0 +1,26 @@
+C:\Users\Aniket\Downloads\Final Year Project\backend\app\routers\pubmed.py:74: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+  gene: str = Query(
+C:\Users\Aniket\Downloads\Final Year Project\backend\app\routers\pubmed.py:147: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+  gene: str = Query(..., example="TP53", description="Gene symbol"),
+C:\Users\Aniket\Downloads\Final Year Project\backend\app\routers\pubmed.py:148: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+  mutation_class: Optional[str] = Query(
+C:\Users\Aniket\Downloads\Final Year Project\backend\app\routers\pubmed.py:266: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+  gene: str = Query(..., example="BRCA1"),
+C:\Users\Aniket\Downloads\Final Year Project\backend\app\routers\genome_view.py:351: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+  chromosome: str  = Query(..., example="17"),
+C:\Users\Aniket\Downloads\Final Year Project\backend\app\routers\genome_view.py:352: FastAPIDeprecationWarning: `example` has been deprecated, please use `examples` instead
+  position:   int  = Query(..., example=43094692),
+INFO:     Started server process [4296]
+INFO:     Waiting for application startup.
+INFO:app.main:============================================================
+INFO:app.main:  GeneMutate AI — WGS Classification Platform v3.0
+INFO:app.main:============================================================
+INFO:app.main:  WGS Ensemble (XGBoost+LightGBM+MLP) — LOADED (97.33%)
+INFO:app.main:  Baseline (LogReg) — LOADED (59.55%)
+INFO:app.main:  PubMed Service — READY (NCBI E-utilities)
+INFO:app.main:  API ready at http://localhost:8000
+INFO:app.main:  Swagger UI: http://localhost:8000/docs
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8000): only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
